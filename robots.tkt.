@@ -1,0 +1,5 @@
+User-agent: *
+
+Allow: /
+
+Sitemap: https://robinbtu.github.io/Mealflow/sitemap.xml
